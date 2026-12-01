@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Політика конфіденційності</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1d1b18; --muted:#5f5a52; --line:#e3ded5; --accent:#3a5a8c; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#161513; --fg:#eceae5; --muted:#a39d93; --line:#302d28; --accent:#8fb0dd; }
+  }
+  :root[data-theme="dark"] { --bg:#161513; --fg:#eceae5; --muted:#a39d93; --line:#302d28; --accent:#8fb0dd; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.65 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:4rem 16px 6rem; }
+  h1 { font-size:1.7rem; line-height:1.2; margin:0 0 .4rem; letter-spacing:-.02em; }
+  .sub { color:var(--muted); margin:0 0 2.5rem; }
+  h2 { font-size:1.05rem; margin:2.2rem 0 .6rem; }
+  ul { padding-left:1.2rem; }
+  li { margin:.3rem 0; }
+  a { color:var(--accent); }
+  footer { margin-top:3.5rem; padding-top:1.2rem; border-top:1px solid var(--line);
+           color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Політика конфіденційності</h1>
+  <p class="sub">College Classroom Agent · оновлено 1 грудня 2026</p>
+
+  <p>College Classroom Agent — приватний інструмент одного викладача для роботи з власними курсами в Google Classroom. Інших користувачів у застосунку немає.</p>
+
+  <h2>Які дані обробляються</h2>
+  <p>Застосунок звертається до Google API від імені викладача й бачить лише те, до чого викладач уже має доступ як власник курсів:</p>
+  <ul>
+    <li>перелік курсів і завдань у них;</li>
+    <li>склад груп: імена студентів і їхні навчальні адреси;</li>
+    <li>стан зданих робіт і виставлені оцінки;</li>
+    <li>документи й форми, які сам застосунок створює на запит викладача.</li>
+  </ul>
+
+  <h2>Навіщо</h2>
+  <p>Єдина мета — підрахунок виконаних робіт, підготовка оцінок і створення навчальних матеріалів. Дані не використовуються для реклами, профілювання чи будь-яких інших цілей.</p>
+
+  <h2>Зберігання</h2>
+  <p>Застосунок не веде власної бази даних і не копіює студентських робіт. Локально зберігається лише токен доступу Google — на комп'ютері викладача, у файлі з правами доступу, закритими для інших. Зведені результати перевірки зберігаються у приватному робочому просторі викладача.</p>
+
+  <h2>Передавання третім сторонам</h2>
+  <p>Жодні дані не передаються, не продаються й не розкриваються третім сторонам. Дані зі сфер Google API не використовуються для навчання узагальнених моделей штучного інтелекту.</p>
+
+  <h2>Відкликання доступу</h2>
+  <p>Доступ можна будь-коли відкликати на сторінці <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Після цього застосунок втрачає доступ негайно, а збережений токен стає недійсним.</p>
+
+  <h2>Відповідність</h2>
+  <p>Використання інформації, отриманої з Google API, відповідає <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, включно з вимогами Limited Use.</p>
+
+  <footer>
+    <p>Питання: vilhovskiy@gmail.com</p>
+    <p><a href="./">На головну</a></p>
+  </footer>
+</main>
+</body>
+</html>
