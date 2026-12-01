@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>College Classroom Agent</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1d1b18; --muted:#5f5a52; --line:#e3ded5; --accent:#3a5a8c; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#161513; --fg:#eceae5; --muted:#a39d93; --line:#302d28; --accent:#8fb0dd; }
+  }
+  :root[data-theme="dark"] { --bg:#161513; --fg:#eceae5; --muted:#a39d93; --line:#302d28; --accent:#8fb0dd; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.65 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:4rem 16px 6rem; }
+  h1 { font-size:1.9rem; line-height:1.2; margin:0 0 .4rem; letter-spacing:-.02em; }
+  .sub { color:var(--muted); margin:0 0 2.5rem; }
+  h2 { font-size:1.1rem; margin:2.5rem 0 .6rem; }
+  ul { padding-left:1.2rem; }
+  li { margin:.3rem 0; }
+  a { color:var(--accent); }
+  footer { margin-top:3.5rem; padding-top:1.2rem; border-top:1px solid var(--line);
+           color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>College Classroom Agent</h1>
+  <p class="sub">Персональний помічник викладача для роботи з Google Classroom</p>
+
+  <p>Це приватний інструмент одного викладача — Андрія Вільховського, ВСП «Оріхівський фаховий коледж ТДАТУ». Він не є публічним сервісом, не має користувачів, крім автора, і не поширюється.</p>
+
+  <h2>Що робить</h2>
+  <ul>
+    <li>раз на тиждень збирає стан зданих робіт по курсах викладача;</li>
+    <li>рахує частку виконаних завдань по кожному студенту й виводить оцінку за узгодженою шкалою;</li>
+    <li>записує оцінки <strong>чернетками</strong>, які викладач переглядає вручну;</li>
+    <li>готує навчальні матеріали — лекції, практичні роботи, тести — у Google Docs і Google Forms.</li>
+  </ul>
+
+  <h2>Чого не робить</h2>
+  <ul>
+    <li>не повертає оцінки студентам без прямої дії викладача;</li>
+    <li>не публікує завдань, матеріалів і оголошень самостійно;</li>
+    <li>не передає жодних даних третім сторонам.</li>
+  </ul>
+
+  <h2>Доступи</h2>
+  <p>Інструмент працює через Google Classroom API, Google Docs API, Google Drive API і Google Forms API від імені самого викладача та лише з тими курсами, де він є викладачем.</p>
+
+  <footer>
+    <p><a href="./privacy.html">Політика конфіденційності</a></p>
+    <p>Контакт: vilhovskiy@gmail.com</p>
+  </footer>
+</main>
+</body>
+</html>
